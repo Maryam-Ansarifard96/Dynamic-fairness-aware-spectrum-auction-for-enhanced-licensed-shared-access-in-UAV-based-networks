@@ -1,0 +1,1 @@
+# Dynamic-fairness-aware-spectrum-auction-for-enhanced-licensed-shared-access-in-UAV-based-networks
